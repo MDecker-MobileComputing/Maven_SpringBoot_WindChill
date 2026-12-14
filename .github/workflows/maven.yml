@@ -7,8 +7,9 @@ on:
 
 jobs:
   job-fatjar:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10     
+#    runs-on: ubuntu-latest
+    runs-on: self-hosted
+    timeout-minutes: 10
     steps:
     - name: Git-Repo auschecken
       uses: actions/checkout@v7

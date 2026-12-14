@@ -9,7 +9,7 @@ jobs:
   job-fatjar:
 #    runs-on: ubuntu-latest
     runs-on: self-hosted
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
     - name: Git-Repo auschecken
       uses: actions/checkout@v7
@@ -21,7 +21,7 @@ jobs:
         cache: maven
     - name: Maven-Wrapper ausführbar machen
       run:  chmod u+x mvnw
-    - name: Maven-Installation checken
+    - name: Maven-Installation überprüfen
       run: ./mvnw --version
     - name: FatJar-Datei mit Maven bauen
       run: ./mvnw --batch-mode clean package

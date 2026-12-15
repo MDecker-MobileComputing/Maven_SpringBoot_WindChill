@@ -3,12 +3,12 @@ name: FatJar bauen
 on:
   push:
     branches: [ "master" ]
-  workflow_dispatch: # Button zum manuellen Starten des Workflows in Web-Oberfläche von "GitHub Actions"
+  workflow_dispatch:
 
 jobs:
   job-fatjar:
-    runs-on: ubuntu-latest
-#    runs-on: self-hosted
+    #runs-on: ubuntu-latest
+    runs-on: self-hosted
     timeout-minutes: 5
     steps:
     - name: Git-Repo auschecken
